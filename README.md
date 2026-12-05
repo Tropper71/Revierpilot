@@ -6,16 +6,16 @@
 
 | | |
 |---|---|
-| **Aktuelle Version** | 2.8.2 vom 05.12.2026 |
+| **Aktuelle Version** | 2.8.3 vom 05.12.2026 |
 | **Android** | 7.0 oder neuer |
 | **Rechtsdaten** | Fassung 2026-11-23.1, wöchentlich gegen amtliche Quellen geprüft |
-| **Handbuch** | 43 Seiten, Stand Version 2.7.0 (Anschussfotos und Jagdschein-Erinnerung noch nicht beschrieben) |
+| **Handbuch** | 43 Seiten, passend zu Version 2.8.3 |
 
 ## Herunterladen
 
 | Datei | Download |
 |---|---|
-| App, Version 2.8.2 (Android 7.0 oder neuer) | [Revierpilot-2.8.2.apk](https://raw.githubusercontent.com/Tropper71/Revierpilot/main/app/Revierpilot-2.8.2.apk) |
+| App, Version 2.8.3 (Android 7.0 oder neuer) | [Revierpilot-2.8.3.apk](https://raw.githubusercontent.com/Tropper71/Revierpilot/main/app/Revierpilot-2.8.3.apk) |
 | Handbuch (PDF, 43 Seiten) | [Revierpilot-Handbuch.pdf](https://raw.githubusercontent.com/Tropper71/Revierpilot/main/docs/Revierpilot-Handbuch.pdf) |
 
 ### So installierst du die App
@@ -125,7 +125,8 @@ Ein Tipp auf **Passende Stände jetzt finden** (in der Ansitzplanung, als Karte 
 
 | Version | Datum | Inhalt |
 |---|---|---|
-| **2.8.2** | 05.12.2026 | Jagdschein: Erinnerung monatlich ab November des Vorjahres bis zum Ablauf, mit Hinweis auf den Antrag bis Ende Januar |
+| **2.8.3** | 05.12.2026 | Knöpfe der Fotoleiste auf schmalen Handys einzeilig; Handbuch beschreibt Anschussfotos, Jagderlaubnisschein und Jagdschein-Erinnerung |
+| 2.8.2 | 05.12.2026 | Jagdschein: Erinnerung monatlich ab November des Vorjahres bis zum Ablauf, mit Hinweis auf den Antrag bis Ende Januar |
 | 2.8.1 | 05.12.2026 | Nachweise: Jagderlaubnisschein neu, Schießnachweis und Waffenbesitzkarte entfernt |
 | 2.8.0 | 05.12.2026 | Fotos vom Anschuss aufnehmen oder aus der Galerie wählen und per WhatsApp, E-Mail oder Teilen-Menü mit der Meldung schicken; Fotos in der Datensicherung |
 | 2.7.0 | 15.11.2026 | Neuer Name **Revierpilot**, Update-Adresse auf das umbenannte Repository *Revierpilot* umgestellt, frühere Standardadressen werden automatisch ersetzt; Handbuch angepasst |
