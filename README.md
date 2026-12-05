@@ -2,20 +2,20 @@
 
 # Revierpilot
 
-**Die kostenlose Jagd-App für Android.** Wetter und Wind, Büchsenlicht, Mond und Solunar, Satellit, Radar und Wetterfilm, Revierkarte mit Ständen, Entfernungs- und Flächenmessung, Standwahl nach Wind, Auto-Standort mit Rückführung, Anschussmeldung an den Schweißhundeführer, Jagdbuch und Jagdzeiten aller Bundesländer in einer App. Ohne Werbung, ohne Konto, alle Revierdaten bleiben auf deinem Handy.
+**Die kostenlose Jagd-App für Android.** Wetter und Wind, Büchsenlicht, Mond und Solunar, Satellit, Radar und Wetterfilm, Revierkarte mit Ständen, Entfernungs- und Flächenmessung, Standwahl nach Wind, Auto-Standort mit Rückführung, Anschussmeldung mit Fotos an den Schweißhundeführer, Jagdbuch und Jagdzeiten aller Bundesländer in einer App. Ohne Werbung, ohne Konto, alle Revierdaten bleiben auf deinem Handy.
 
 | | |
 |---|---|
-| **Aktuelle Version** | 2.7.0 vom 15.11.2026 |
+| **Aktuelle Version** | 2.8.2 vom 05.12.2026 |
 | **Android** | 7.0 oder neuer |
-| **Rechtsdaten** | Fassung 2026-11-10.3, wöchentlich gegen amtliche Quellen geprüft |
-| **Handbuch** | 43 Seiten, passend zu Version 2.7.0 |
+| **Rechtsdaten** | Fassung 2026-11-23.1, wöchentlich gegen amtliche Quellen geprüft |
+| **Handbuch** | 43 Seiten, Stand Version 2.7.0 (Anschussfotos und Jagdschein-Erinnerung noch nicht beschrieben) |
 
 ## Herunterladen
 
 | Datei | Download |
 |---|---|
-| App, Version 2.7.0 (Android 7.0 oder neuer) | [Revierpilot-2.7.0.apk](https://raw.githubusercontent.com/Tropper71/Revierpilot/main/app/Revierpilot-2.7.0.apk) |
+| App, Version 2.8.2 (Android 7.0 oder neuer) | [Revierpilot-2.8.2.apk](https://raw.githubusercontent.com/Tropper71/Revierpilot/main/app/Revierpilot-2.8.2.apk) |
 | Handbuch (PDF, 43 Seiten) | [Revierpilot-Handbuch.pdf](https://raw.githubusercontent.com/Tropper71/Revierpilot/main/docs/Revierpilot-Handbuch.pdf) |
 
 ### So installierst du die App
@@ -30,7 +30,23 @@
 
 > Keine Rechtsberatung. Maßgeblich sind die amtlich verkündeten Vorschriften und die Anordnungen deiner Jagdbehörde.
 
-## Neu in Version 2.7.0: Neuer Name Revierpilot
+## Neu in Version 2.8: Fotos vom Anschuss und Jagdschein-Erinnerung
+
+**Fotos vom Anschuss (2.8.0):** Schweiß, Schnitthaar oder Knochensplitter direkt aus der App fotografieren und mit der Meldung an den Schweißhundeführer schicken.
+
+- *Foto aufnehmen* öffnet die Kamera, *Aus Galerie* übernimmt vorhandene Bilder, auch mehrere auf einmal. Möglich beim Erfassen des Anschusses und direkt im Fenster *Anschuss melden*
+- Fotos werden verkleinert (lange Kante 1600 Pixel, etwa 300 KB) und gehören zur Nachsuche. Großansicht mit Wischen, Löschen mit zweitem Tippen
+- Beim Melden sind alle Fotos vorausgewählt, Tippen schließt einzelne aus. Der Text nennt die Zahl der Fotos im Anhang
+- **WhatsApp, E-Mail und Andere App** schicken Text und Fotos zusammen. Per **SMS** gehen keine Fotos, die App weist darauf hin. Übernimmt WhatsApp bei mehreren Bildern den Text nicht, liegt er in der Zwischenablage
+- Fotos sind in der Datensicherung enthalten. Sie bleiben auf dem Handy und verlassen es nur, wenn du sie selbst verschickst
+
+**Fristen und Nachweise (2.8.1 und 2.8.2):**
+
+- Nachweise sind jetzt Jagdschein, **Jagderlaubnisschein** und Jagdhaftpflicht. Schießnachweis und Waffenbesitzkarte sind entfallen
+- **Jagdschein:** Erinnerung am 1. jedes Monats um 9 Uhr, ab November des Jahres vor dem Ablauf bis zum Ablaufmonat, mit Hinweis auf den Antrag bis Ende Januar
+- Alle anderen Fristen erinnern weiter 7 Tage vorher
+
+## Seit Version 2.7.0: Neuer Name Revierpilot
 
 Die App heißt jetzt **Revierpilot**. Ein Update über die installierte Version behält alle Daten. Die Update-Adresse für die Rechtsdaten stellt die App selbst auf das umbenannte Repository um.
 
@@ -98,18 +114,21 @@ Ein Tipp auf **Passende Stände jetzt finden** (in der Ansitzplanung, als Karte 
 - **Wetterkarte:** Satellitenbild, Niederschlagsradar mit 2-Stunden-Vorhersage, Vorhersagefilm 48 h mit Wolken, Niederschlag, Wind und Temperatur
 - **Mond:** Phase, Auf- und Untergang, Mondkalender, Solunar-Perioden
 - **Karte:** basemap.de, Luftbild und Flurstücke Brandenburg, OpenStreetMap, OpenTopoMap; Einrichtungen, Witterungsfahnen, Windpfeile, Entfernungsringe 100, 200 und 300 m, Messen, Pirschwege, Offline-Karten
-- **Jagdbuch:** Ansitzbuch, Strecke, Nachsuche mit Anschuss, Wartezeit und Meldung an den Schweißhundeführer per WhatsApp, SMS oder E-Mail, Abschussplan, Wildschaden
+- **Jagdbuch:** Ansitzbuch, Strecke, Nachsuche mit Anschuss, Fotos, Wartezeit und Meldung an den Schweißhundeführer per WhatsApp, SMS oder E-Mail, Abschussplan, Wildschaden
 - **Jagdrecht:** Jagdzeiten aller 16 Länder, für Brandenburg mit BbgJagdG, BbgJagdDV und Artenliste; Rechtsdaten per Online-Update mit Vorschau der Änderungen
 - **Messen:** Strecke, Entfernung vom eigenen Standort oder ab einem Stand, Fläche mit Umfang
 - **Auto-Standort:** Auto per GPS merken und mit Pfeil und Entfernung zurückfinden
-- **Mehr:** Reviere teilen, Fristen und Nachweise, Drückjagdplanung mit Schussfeldern, Export nach Excel, KML, GeoJSON und GPX, Datensicherung
+- **Mehr:** Reviere teilen, Fristen und Nachweise mit Erinnerung (Jagdschein monatlich ab November des Vorjahres), Drückjagdplanung mit Schussfeldern, Export nach Excel, KML, GeoJSON und GPX, Datensicherung
 - Darstellung Dunkel, Hell und Rotlicht, Widget für den Startbildschirm
 
 ## Versionen
 
 | Version | Datum | Inhalt |
 |---|---|---|
-| **2.7.0** | 15.11.2026 | Neuer Name **Revierpilot**, Update-Adresse auf das umbenannte Repository *Revierpilot* umgestellt, frühere Standardadressen werden automatisch ersetzt; Handbuch angepasst |
+| **2.8.2** | 05.12.2026 | Jagdschein: Erinnerung monatlich ab November des Vorjahres bis zum Ablauf, mit Hinweis auf den Antrag bis Ende Januar |
+| 2.8.1 | 05.12.2026 | Nachweise: Jagderlaubnisschein neu, Schießnachweis und Waffenbesitzkarte entfernt |
+| 2.8.0 | 05.12.2026 | Fotos vom Anschuss aufnehmen oder aus der Galerie wählen und per WhatsApp, E-Mail oder Teilen-Menü mit der Meldung schicken; Fotos in der Datensicherung |
+| 2.7.0 | 15.11.2026 | Neuer Name **Revierpilot**, Update-Adresse auf das umbenannte Repository *Revierpilot* umgestellt, frühere Standardadressen werden automatisch ersetzt; Handbuch angepasst |
 | 2.6.1 | 15.11.2026 | Treffpunkt in der Anschussmeldung frei wählbar (keiner, Auto-Standort oder freie Position per GPS, Karte oder Koordinaten), nicht mehr automatisch das Auto; Handbuch 43 Seiten |
 | 2.6.0 | 15.11.2026 | Anschuss per WhatsApp, SMS oder E-Mail an den Schweißhundeführer melden, Kontakte mit E-Mail und bearbeitbar; Handbuch auf 42 Seiten erweitert |
 | 2.5.0 | 15.11.2026 | Wetterkarte mit Satellit, Radar, Radarvorhersage und Vorhersagefilm 48 h; Handbuch auf 40 Seiten erweitert |
