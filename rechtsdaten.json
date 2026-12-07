@@ -1,20 +1,20 @@
 {
  "format": "revierbuch-rechtsdaten",
- "version": "2026-11-23.1",
- "geprueftAm": "2026-11-23",
+ "version": "2026-12-07.1",
+ "geprueftAm": "2026-12-07",
  "hinweis": "Jagdzeiten Brandenburg = Bundes-Jagdzeitenverordnung (JagdZeitV) mit den Abweichungen aus § 5 BbgJagdDV. Wild ohne festgesetzte Jagdzeit ist nach § 22 Abs. 2 BJagdG ganzjährig zu schonen. Bei ganzjähriger Jagdzeit gilt § 22 Abs. 4 BJagdG (Elterntierschutz). Tierseuchenrechtliche Allgemeinverfügungen (z. B. ASP-Restriktionszonen) und Schutzgebietsverordnungen gehen vor. Kormoran ist in Brandenburg nicht jagdbar; Abschüsse nur nach der Brandenburgischen Kormoranverordnung (BbgKorV): Sonnenaufgang bis -untergang, bis 500 m um Fischereigewässer und Teichwirtschaften, vom 16. März bis 15. August nur immature, nicht brütende Vögel, nicht in Schutzgebieten und befriedeten Bezirken, kein Bleischrot.",
  "quellen": [
   {
    "id": "bbgjagdg",
    "titel": "Jagdgesetz für das Land Brandenburg (BbgJagdG)",
    "url": "https://bravors.brandenburg.de/gesetze/bbgjagdg",
-   "stand": "zuletzt geändert durch § 64 Absatz 2 Satz 1 dieses Gesetzes, Bekanntmachung vom 20. Mai 2026 (GVBl.I/26, [Nr. 17]) (geprüft 23.11.2026, keine neuere Änderung)"
+   "stand": "zuletzt geändert durch § 64 Absatz 2 Satz 1 dieses Gesetzes, Bekanntmachung vom 20. Mai 2026 (GVBl.I/26, [Nr. 17]) (geprüft 07.12.2026, keine neuere Änderung)"
   },
   {
    "id": "bbgjagddv",
    "titel": "Verordnung zur Durchführung des Jagdgesetzes für das Land Brandenburg (BbgJagdDV)",
    "url": "https://bravors.brandenburg.de/verordnungen/bbgjagddv",
-   "stand": "zuletzt geändert durch Artikel 2 des Gesetzes vom 24. März 2026 (GVBl.I/26, [Nr. 8], S.3, ber. GVBl.I/26 [Nr. 10]) (geprüft 23.11.2026, keine neuere Änderung)"
+   "stand": "zuletzt geändert durch Artikel 2 des Gesetzes vom 24. März 2026 (GVBl.I/26, [Nr. 8], S.3, ber. GVBl.I/26 [Nr. 10]) (geprüft 07.12.2026, keine neuere Änderung)"
   },
   {
    "id": "jagdzeitv",
@@ -51,6 +51,18 @@
    "titel": "Allgemeinverfügung MLEUV: Revierübergreifender Managementplan für die Bejagung der Tierart Wolf vom 3. November 2026 (Amtsblatt für Brandenburg Nr. 45 vom 18.11.2026, S. 943)",
    "url": "https://bravors.brandenburg.de/fm/76/Amtsblatt%2045_26.pdf",
    "stand": "Bekannt gemacht 18.11.2026, in Kraft 19.11.2026, befristet bis 03.11.2031"
+  },
+  {
+   "id": "mleuv-wolf-aussetzung",
+   "titel": "MLEUV Brandenburg: Wolfsmanagementplan, oberste Jagdbehörde setzt Vollzug bis auf Weiteres aus (Presseinformation 243/2026 vom 02.12.2026)",
+   "url": "https://mleuv.brandenburg.de/mleuv/de/aktuelles/presseinformationen/detail/~02-12-2026-wolfsmanagementplan_bis_auf_weiteres_ausgesetzt",
+   "stand": "Vollzug ausgesetzt seit 02.12.2026, bis auf Weiteres"
+  },
+  {
+   "id": "mleuv-jagdabgabe",
+   "titel": "MLEUV Brandenburg: Erhebung der Jagdabgabe bis auf Weiteres ausgesetzt (Presseinformation 239/2026 vom 27.11.2026)",
+   "url": "https://mleuv.brandenburg.de/mleuv/de/aktuelles/presseinformationen/detail/~27-11-2026-aussetzung-jagdabgabe",
+   "stand": "Erlass vom 25.11.2026, ausgesetzt bis zu einer Gesetzesänderung"
   }
  ],
  "aenderungen": [
@@ -81,6 +93,10 @@
   {
    "datum": "2026-11-23",
    "text": "Brandenburg Wolf: Revierübergreifender Managementplan für die Bejagung der Tierart Wolf als Allgemeinverfügung des MLEUV vom 3. November 2026 (Amtsblatt für Brandenburg Nr. 45 vom 18.11.2026, S. 943) seit 19.11.2026 in Kraft, befristet bis 3.11.2031. Keine feste Jagdzeit: Jagd nur in Interventionsgebieten (1,5 km um einen begutachteten Wolfsschaden bei Herdenschutz) für acht Wochen nach Information durch die untere Jagdbehörde, landesweit höchstens zehn Wölfe im Jagdjahr 2026/27, Anzeige- und Probenahmepflichten. Hinweis und Quelle beim Wolf angepasst; Grundsatz § 5 Abs. 3 BbgJagdDV (ganzjährig geschont) unverändert. BbgJagdG (20.05.2026) und BbgJagdDV (24.03.2026) unverändert."
+  },
+  {
+   "datum": "2026-12-07",
+   "text": "Brandenburg Wolf: Die oberste Jagdbehörde (MLEUV) hat die unteren Jagdbehörden angewiesen, den Vollzug der Allgemeinverfügung \"Revierübergreifender Managementplan für die Bejagung der Tierart Wolf\" vom 3.11.2026 mit sofortiger Wirkung bis auf Weiteres auszusetzen (Presseinformation 243/2026 vom 02.12.2026), nach Eilantrag und Klage beim VG Potsdam vom 30.11.2026. Wolfsjagd auf Grundlage des Managementplans ist derzeit nicht zulässig; Einzelfallanordnungen nach BJagdG bleiben möglich. Hinweis beim Wolf angepasst, Jagdzeit unverändert (ganzjährig geschont, § 5 Abs. 3 BbgJagdDV). Jagdabgabe: Erhebung nach Erlass vom 25.11.2026 bis auf Weiteres ausgesetzt (Presseinformation 239/2026), Hinweis bei § 23 BbgJagdG ergänzt; Wortlaut § 2 BbgJagdDV unverändert. Gesetzestexte unverändert: BbgJagdG (20.05.2026), BbgJagdDV (24.03.2026), JagdZeitV (07.03.2018), BJagdG (29.03.2026). Übrige Länder ohne eingearbeitete Änderung."
   }
  ],
  "wildarten": [
@@ -706,13 +722,13 @@
    "name": "Wolf",
    "gruppe": "Haarwild",
    "kategorie": "Raubwild",
-   "hinweis": "Grundsatz: ganzjährig geschont (§ 5 Abs. 3 BbgJagdDV), keine feste Jagdzeit. Seit 19.11.2026 gilt die Allgemeinverfügung des MLEUV (oberste Jagdbehörde) \"Revierübergreifender Managementplan für die Bejagung der Tierart Wolf\" vom 3. November 2026 (ABl. Nr. 45 vom 18.11.2026, S. 943), befristet bis 3.11.2031, Grundlage § 22d Abs. 2 BJagdG: Nach einem Schaden an Weidetier oder Herdengebrauchshund (Meldung an die Wolfshotline des LfU binnen 24 Stunden, Feststellung durch Sachverständige Person, geeigneter Herdenschutz) wird ein Interventionsgebiet gebildet (alle Jagdbezirke ganz oder teilweise im Umkreis von 1,5 km um den Schadensort). Nach Information durch die untere Jagdbehörde ist dort die Jagd auf einen adulten oder subadulten Wolf für acht Wochen zulässig (Schonzeit insoweit aufgehoben); sie endet mit der Erlegung. Landesweit höchstens zehn Wölfe im Jagdjahr 2026/27, danach endet die Bejagung in allen Interventionsgebieten. Erlegung, Krankschuss und Totfund unverzüglich der unteren Jagdbehörde (mit GPS-Koordinaten) und der Wolfshotline anzeigen; Untersuchung und Probenahme ermöglichen. Nachtsichttechnik im Interventionsgebiet zulässig. Gilt nicht in bestimmten FFH-Gebieten und auf Bundesflächen. Ohne Information der unteren Jagdbehörde keine Jagd auf den Wolf.",
+   "hinweis": "Grundsatz: ganzjährig geschont (§ 5 Abs. 3 BbgJagdDV), keine feste Jagdzeit. WICHTIG: Seit 2.12.2026 ist der Vollzug der Allgemeinverfügung zum Wolfsmanagementplan auf Weisung der obersten Jagdbehörde (MLEUV, Presseinformation 243/2026) mit sofortiger Wirkung bis auf Weiteres ausgesetzt, weil am 30.11.2026 beim Verwaltungsgericht Potsdam ein Eilantrag mit Klage dagegen eingegangen ist. Auf dieser Grundlage darf die untere Jagdbehörde derzeit keine Wolfsjagd zulassen; möglich bleiben nur Anordnungen der Erlegung im Einzelfall nach dem Bundesjagdgesetz. Die folgenden Regeln gelten erst wieder, wenn der Vollzug fortgesetzt wird. Seit 19.11.2026 gilt die Allgemeinverfügung des MLEUV (oberste Jagdbehörde) \"Revierübergreifender Managementplan für die Bejagung der Tierart Wolf\" vom 3. November 2026 (ABl. Nr. 45 vom 18.11.2026, S. 943), befristet bis 3.11.2031, Grundlage § 22d Abs. 2 BJagdG: Nach einem Schaden an Weidetier oder Herdengebrauchshund (Meldung an die Wolfshotline des LfU binnen 24 Stunden, Feststellung durch Sachverständige Person, geeigneter Herdenschutz) wird ein Interventionsgebiet gebildet (alle Jagdbezirke ganz oder teilweise im Umkreis von 1,5 km um den Schadensort). Nach Information durch die untere Jagdbehörde ist dort die Jagd auf einen adulten oder subadulten Wolf für acht Wochen zulässig (Schonzeit insoweit aufgehoben); sie endet mit der Erlegung. Landesweit höchstens zehn Wölfe im Jagdjahr 2026/27, danach endet die Bejagung in allen Interventionsgebieten. Erlegung, Krankschuss und Totfund unverzüglich der unteren Jagdbehörde (mit GPS-Koordinaten) und der Wolfshotline anzeigen; Untersuchung und Probenahme ermöglichen. Nachtsichttechnik im Interventionsgebiet zulässig. Gilt nicht in bestimmten FFH-Gebieten und auf Bundesflächen. Ohne Information der unteren Jagdbehörde keine Jagd auf den Wolf.",
    "klassen": [
     {
      "id": "alle",
      "name": "Wolf",
      "ranges": "geschont",
-     "quelle": "BbgJagdDV § 5 Abs. 3; Allgemeinverfügung MLEUV vom 3.11.2026 (ABl. 2026 Nr. 45 S. 943)"
+     "quelle": "BbgJagdDV § 5 Abs. 3; Allgemeinverfügung MLEUV vom 3.11.2026 (ABl. 2026 Nr. 45 S. 943); Vollzug ausgesetzt seit 2.12.2026 (MLEUV PI 243/2026)"
     }
    ]
   },
@@ -1480,7 +1496,7 @@
      [
       "23",
       "Aufkommen, Gegenstand und Verfahren der Förderung (Jagdabgabe)",
-      "Jagdabgabe je Jagdjahr: 25 Euro Jahresjagdschein, 5 Euro Tagesjagdschein (BbgJagdDV § 2)."
+      "Jagdabgabe je Jagdjahr: 25 Euro Jahresjagdschein, 5 Euro Tagesjagdschein (BbgJagdDV § 2). Erhebung derzeit ausgesetzt: Nach Erlass der obersten Jagdbehörde vom 25.11.2026 erheben die unteren Jagdbehörden die Jagdabgabe bis auf Weiteres nicht (Zweifel des VG Potsdam an der Festsetzung der Höhe per Rechtsverordnung). Die Jagdscheingebühr bleibt unberührt; bestandskräftig erhobene Abgaben bleiben wirksam (MLEUV, Presseinformation 239/2026)."
      ]
     ]
    },
