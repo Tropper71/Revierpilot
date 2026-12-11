@@ -6,16 +6,16 @@
 
 | | |
 |---|---|
-| **Aktuelle Version** | 2.9.1 vom 11.12.2026 |
+| **Aktuelle Version** | 2.9.2 vom 11.12.2026 |
 | **Android** | 7.0 oder neuer |
 | **Rechtsdaten** | Fassung 2026-11-23.1, wöchentlich gegen amtliche Quellen geprüft |
-| **Handbuch** | 43 Seiten, passend zu Version 2.9.1 |
+| **Handbuch** | 43 Seiten, passend zu Version 2.9.2 |
 
 ## Herunterladen
 
 | Datei | Download |
 |---|---|
-| App, Version 2.9.1 (Android 7.0 oder neuer) | [Revierpilot-2.9.1.apk](https://raw.githubusercontent.com/Tropper71/Revierpilot/main/app/Revierpilot-2.9.1.apk) |
+| App, Version 2.9.2 (Android 7.0 oder neuer) | [Revierpilot-2.9.2.apk](https://raw.githubusercontent.com/Tropper71/Revierpilot/main/app/Revierpilot-2.9.2.apk) |
 | Handbuch (PDF, 43 Seiten) | [Revierpilot-Handbuch.pdf](https://raw.githubusercontent.com/Tropper71/Revierpilot/main/docs/Revierpilot-Handbuch.pdf) |
 
 ### So installierst du die App
@@ -34,7 +34,7 @@
 
 Wer gerade wo sitzt, meldet ihr meist in der WhatsApp-Gruppe. Revierpilot übernimmt diese Meldungen und zeigt die Stände als belegt:
 
-- **Übernehmen:** In WhatsApp die Nachricht lange antippen und *Kopieren* tippen (mehrere markierte gehen auch), dann Revierpilot öffnen. Viele Meldungen auf einmal: in der Gruppe *Mehr > Chat exportieren > Ohne Medien* und Revierpilot wählen (ausgewertet werden die letzten 24 Stunden). Die App erkennt Stand, Uhrzeiten wie *ab 16 Uhr* oder *bis 18:30* und Wörter wie *frei* oder *abgebaumt*, zeigt einen Vorschlag zum Prüfen und übernimmt ihn. Ohne Uhrzeit gilt die Belegung bis zum Ende des Büchsenlichts
+- **Übernehmen:** In WhatsApp die Nachricht lange antippen und *Kopieren* tippen (mehrere markierte gehen auch), dann Revierpilot öffnen. Viele Meldungen auf einmal: in der Gruppe *Mehr > Chat exportieren > Ohne Medien* und Revierpilot wählen (ausgewertet werden die letzten 24 Stunden). Die App erkennt den Stand (auch nur am kennzeichnenden Teil des Namens, etwa *Bruchwiese* für *Kanzel Bruchwiese*), Uhrzeiten wie *ab 16 Uhr* oder *bis 18:30* und Wörter wie *frei* oder *abgebaumt*, zeigt einen Vorschlag zum Prüfen und übernimmt ihn. Ohne Uhrzeit gilt die Belegung bis zum Ende des Büchsenlichts
 - **Anzeige:** belegte Stände auf der Karte mit rotem Rahmen, Name und Uhrzeit; in der Standwahl unter *nicht geeignet*; Übersicht unter *Mehr > Standbelegung*, dort auch Text einfügen oder von Hand eintragen
 - **Eigene Meldung:** Läuft ein Ansitz, schickt *Melden* auf der Startseite eine Nachricht in festem Format an die Gruppe, etwa *🎯 Belegt: Kanzel Bruchwiese, 15:30 bis 18:15 · Ralf (Revierpilot)*. Beim Beenden bietet die App *Frei melden* an
 - Die Standnamen müssen bei allen gleich heißen, am besten nutzen alle dieselbe Revierdatei. Die Anzeige ist nur so aktuell wie die geteilten Nachrichten
@@ -138,7 +138,8 @@ Ein Tipp auf **Passende Stände jetzt finden** (in der Ansitzplanung, als Karte 
 
 | Version | Datum | Inhalt |
 |---|---|---|
-| **2.9.1** | 11.12.2026 | Standbelegung über *Kopieren* (Zwischenablage wird beim Öffnen der App geprüft) und über *Chat exportieren*, weil WhatsApp Textnachrichten nicht an andere Apps teilt; Handbuch 9.8 angepasst |
+| **2.9.2** | 11.12.2026 | Standbelegung: Stand auch am kennzeichnenden Namensteil erkannt, Zwischenablage zuverlässiger gelesen, Vorschlag auch nach einem offenen Hinweisfenster, Meldung ohne erkannten Stand zur Auswahl; Handbuch 9.8 ergänzt |
+| 2.9.1 | 11.12.2026 | Standbelegung über *Kopieren* (Zwischenablage wird beim Öffnen der App geprüft) und über *Chat exportieren*, weil WhatsApp Textnachrichten nicht an andere Apps teilt; Handbuch 9.8 angepasst |
 | 2.9.0 | 11.12.2026 | Standbelegung: Meldungen aus WhatsApp an die App teilen, belegte Stände auf Karte und in der Standwahl, eigene Belegung und Frei-Meldung in die Gruppe; Handbuch Abschnitt 9.8 |
 | 2.8.4 | 11.12.2026 | Ansitz beginnen, Strecke, Anschuss und Auto-Standort von der Startseite ins Menü *Mehr* (*Schnell erfassen*) verlegt; laufender Ansitz mit *Beenden* auf der Startseite; Handbuch angepasst |
 | 2.8.3 | 05.12.2026 | Knöpfe der Fotoleiste auf schmalen Handys einzeilig; Handbuch beschreibt Anschussfotos, Jagderlaubnisschein und Jagdschein-Erinnerung |
