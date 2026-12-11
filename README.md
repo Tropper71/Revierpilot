@@ -6,16 +6,16 @@
 
 | | |
 |---|---|
-| **Aktuelle Version** | 2.8.3 vom 05.12.2026 |
+| **Aktuelle Version** | 2.8.4 vom 11.12.2026 |
 | **Android** | 7.0 oder neuer |
 | **Rechtsdaten** | Fassung 2026-11-23.1, wöchentlich gegen amtliche Quellen geprüft |
-| **Handbuch** | 43 Seiten, passend zu Version 2.8.3 |
+| **Handbuch** | 43 Seiten, passend zu Version 2.8.4 |
 
 ## Herunterladen
 
 | Datei | Download |
 |---|---|
-| App, Version 2.8.3 (Android 7.0 oder neuer) | [Revierpilot-2.8.3.apk](https://raw.githubusercontent.com/Tropper71/Revierpilot/main/app/Revierpilot-2.8.3.apk) |
+| App, Version 2.8.4 (Android 7.0 oder neuer) | [Revierpilot-2.8.4.apk](https://raw.githubusercontent.com/Tropper71/Revierpilot/main/app/Revierpilot-2.8.4.apk) |
 | Handbuch (PDF, 43 Seiten) | [Revierpilot-Handbuch.pdf](https://raw.githubusercontent.com/Tropper71/Revierpilot/main/docs/Revierpilot-Handbuch.pdf) |
 
 ### So installierst du die App
@@ -30,7 +30,11 @@
 
 > Keine Rechtsberatung. Maßgeblich sind die amtlich verkündeten Vorschriften und die Anordnungen deiner Jagdbehörde.
 
-## Neu in Version 2.8: Fotos vom Anschuss und Jagdschein-Erinnerung
+## Neu in Version 2.8.4: Aufgeräumte Startseite
+
+Die Knöpfe *Ansitz beginnen*, *Strecke*, *Anschuss* und *Auto-Standort* stehen nicht mehr auf der Startseite, sondern oben im Menü **Mehr** unter *Schnell erfassen*. Die Startseite zeigt damit nur noch Warnungen, Büchsenlicht, Tagesuhr und Tagesinfos. Läuft ein Ansitz, erscheint er weiter auf der Startseite, mit *Anblick* und *Beenden*.
+
+## Seit Version 2.8: Fotos vom Anschuss und Jagdschein-Erinnerung
 
 **Fotos vom Anschuss (2.8.0):** Schweiß, Schnitthaar oder Knochensplitter direkt aus der App fotografieren und mit der Meldung an den Schweißhundeführer schicken.
 
@@ -87,7 +91,7 @@ Das **Lineal** in der Kartenleiste startet das Messwerkzeug direkt auf der Karte
 
 Vor dem Ansitz oder bevor du als Treiber oder Schütze zur Drückjagd aufbrichst, merkst du dir mit einem Tipp, wo das Auto steht. Nach der Jagd führt dich die App auf direktem Weg zurück.
 
-- **Auto-Standort merken:** auf der Startseite, als Auto-Symbol in der Kartenleiste, im Plus-Menü der Karte und bei jeder Drückjagd
+- **Auto-Standort merken:** unter *Mehr > Schnell erfassen*, als Auto-Symbol in der Kartenleiste, im Plus-Menü der Karte und bei jeder Drückjagd
 - **Genaue Messung:** bis zu 15 Sekunden GPS, der genaueste Wert wird gespeichert, mit Anzeige der Genauigkeit. Ohne Empfang lässt sich das Auto auf der Karte setzen
 - **Zum Auto:** Pfeil in Richtung Auto (dreht sich mit dem Kompass des Handys), Entfernung in Luftlinie, Himmelsrichtung mit Gradzahl und geschätzte Gehzeit, laufend aktualisiert. Bei weniger als 15 m meldet die App *Am Auto*
 - **Auf der Karte:** Auto-Symbol, eigene Position und Luftlinie mit Entfernung. Auf Wunsch Übergabe an eine andere Karten-App
@@ -118,14 +122,15 @@ Ein Tipp auf **Passende Stände jetzt finden** (in der Ansitzplanung, als Karte 
 - **Jagdrecht:** Jagdzeiten aller 16 Länder, für Brandenburg mit BbgJagdG, BbgJagdDV und Artenliste; Rechtsdaten per Online-Update mit Vorschau der Änderungen
 - **Messen:** Strecke, Entfernung vom eigenen Standort oder ab einem Stand, Fläche mit Umfang
 - **Auto-Standort:** Auto per GPS merken und mit Pfeil und Entfernung zurückfinden
-- **Mehr:** Reviere teilen, Fristen und Nachweise mit Erinnerung (Jagdschein monatlich ab November des Vorjahres), Drückjagdplanung mit Schussfeldern, Export nach Excel, KML, GeoJSON und GPX, Datensicherung
+- **Mehr:** *Schnell erfassen* mit Ansitz, Strecke, Anschuss und Auto-Standort, Reviere teilen, Fristen und Nachweise mit Erinnerung (Jagdschein monatlich ab November des Vorjahres), Drückjagdplanung mit Schussfeldern, Export nach Excel, KML, GeoJSON und GPX, Datensicherung
 - Darstellung Dunkel, Hell und Rotlicht, Widget für den Startbildschirm
 
 ## Versionen
 
 | Version | Datum | Inhalt |
 |---|---|---|
-| **2.8.3** | 05.12.2026 | Knöpfe der Fotoleiste auf schmalen Handys einzeilig; Handbuch beschreibt Anschussfotos, Jagderlaubnisschein und Jagdschein-Erinnerung |
+| **2.8.4** | 11.12.2026 | Ansitz beginnen, Strecke, Anschuss und Auto-Standort von der Startseite ins Menü *Mehr* (*Schnell erfassen*) verlegt; laufender Ansitz mit *Beenden* auf der Startseite; Handbuch angepasst |
+| 2.8.3 | 05.12.2026 | Knöpfe der Fotoleiste auf schmalen Handys einzeilig; Handbuch beschreibt Anschussfotos, Jagderlaubnisschein und Jagdschein-Erinnerung |
 | 2.8.2 | 05.12.2026 | Jagdschein: Erinnerung monatlich ab November des Vorjahres bis zum Ablauf, mit Hinweis auf den Antrag bis Ende Januar |
 | 2.8.1 | 05.12.2026 | Nachweise: Jagderlaubnisschein neu, Schießnachweis und Waffenbesitzkarte entfernt |
 | 2.8.0 | 05.12.2026 | Fotos vom Anschuss aufnehmen oder aus der Galerie wählen und per WhatsApp, E-Mail oder Teilen-Menü mit der Meldung schicken; Fotos in der Datensicherung |
