@@ -6,16 +6,16 @@
 
 | | |
 |---|---|
-| **Aktuelle Version** | 2.8.4 vom 11.12.2026 |
+| **Aktuelle Version** | 2.9.0 vom 11.12.2026 |
 | **Android** | 7.0 oder neuer |
 | **Rechtsdaten** | Fassung 2026-11-23.1, wöchentlich gegen amtliche Quellen geprüft |
-| **Handbuch** | 43 Seiten, passend zu Version 2.8.4 |
+| **Handbuch** | 43 Seiten, passend zu Version 2.9.0 |
 
 ## Herunterladen
 
 | Datei | Download |
 |---|---|
-| App, Version 2.8.4 (Android 7.0 oder neuer) | [Revierpilot-2.8.4.apk](https://raw.githubusercontent.com/Tropper71/Revierpilot/main/app/Revierpilot-2.8.4.apk) |
+| App, Version 2.9.0 (Android 7.0 oder neuer) | [Revierpilot-2.9.0.apk](https://raw.githubusercontent.com/Tropper71/Revierpilot/main/app/Revierpilot-2.9.0.apk) |
 | Handbuch (PDF, 43 Seiten) | [Revierpilot-Handbuch.pdf](https://raw.githubusercontent.com/Tropper71/Revierpilot/main/docs/Revierpilot-Handbuch.pdf) |
 
 ### So installierst du die App
@@ -30,7 +30,16 @@
 
 > Keine Rechtsberatung. Maßgeblich sind die amtlich verkündeten Vorschriften und die Anordnungen deiner Jagdbehörde.
 
-## Neu in Version 2.8.4: Aufgeräumte Startseite
+## Neu in Version 2.9.0: Standbelegung aus WhatsApp
+
+Wer gerade wo sitzt, meldet ihr meist in der WhatsApp-Gruppe. Revierpilot übernimmt diese Meldungen und zeigt die Stände als belegt:
+
+- **Übernehmen:** In WhatsApp die Nachricht lange antippen (mehrere gehen auch), *Teilen* und *Revierpilot* wählen. Die App erkennt Stand, Uhrzeiten wie *ab 16 Uhr* oder *bis 18:30* und Wörter wie *frei* oder *abgebaumt*, zeigt einen Vorschlag zum Prüfen und übernimmt ihn. Ohne Uhrzeit gilt die Belegung bis zum Ende des Büchsenlichts
+- **Anzeige:** belegte Stände auf der Karte mit rotem Rahmen, Name und Uhrzeit; in der Standwahl unter *nicht geeignet*; Übersicht unter *Mehr > Standbelegung*, dort auch Text einfügen oder von Hand eintragen
+- **Eigene Meldung:** Läuft ein Ansitz, schickt *Melden* auf der Startseite eine Nachricht in festem Format an die Gruppe, etwa *🎯 Belegt: Kanzel Bruchwiese, 15:30 bis 18:15 · Ralf (Revierpilot)*. Beim Beenden bietet die App *Frei melden* an
+- Die Standnamen müssen bei allen gleich heißen, am besten nutzen alle dieselbe Revierdatei. Die Anzeige ist nur so aktuell wie die geteilten Nachrichten
+
+## Seit Version 2.8.4: Aufgeräumte Startseite
 
 Die Knöpfe *Ansitz beginnen*, *Strecke*, *Anschuss* und *Auto-Standort* stehen nicht mehr auf der Startseite, sondern oben im Menü **Mehr** unter *Schnell erfassen*. Die Startseite zeigt damit nur noch Warnungen, Büchsenlicht, Tagesuhr und Tagesinfos. Läuft ein Ansitz, erscheint er weiter auf der Startseite, mit *Anblick* und *Beenden*.
 
@@ -122,14 +131,15 @@ Ein Tipp auf **Passende Stände jetzt finden** (in der Ansitzplanung, als Karte 
 - **Jagdrecht:** Jagdzeiten aller 16 Länder, für Brandenburg mit BbgJagdG, BbgJagdDV und Artenliste; Rechtsdaten per Online-Update mit Vorschau der Änderungen
 - **Messen:** Strecke, Entfernung vom eigenen Standort oder ab einem Stand, Fläche mit Umfang
 - **Auto-Standort:** Auto per GPS merken und mit Pfeil und Entfernung zurückfinden
-- **Mehr:** *Schnell erfassen* mit Ansitz, Strecke, Anschuss und Auto-Standort, Reviere teilen, Fristen und Nachweise mit Erinnerung (Jagdschein monatlich ab November des Vorjahres), Drückjagdplanung mit Schussfeldern, Export nach Excel, KML, GeoJSON und GPX, Datensicherung
+- **Mehr:** *Schnell erfassen* mit Ansitz, Strecke, Anschuss, Standbelegung und Auto-Standort, Reviere teilen, Fristen und Nachweise mit Erinnerung (Jagdschein monatlich ab November des Vorjahres), Drückjagdplanung mit Schussfeldern, Export nach Excel, KML, GeoJSON und GPX, Datensicherung
 - Darstellung Dunkel, Hell und Rotlicht, Widget für den Startbildschirm
 
 ## Versionen
 
 | Version | Datum | Inhalt |
 |---|---|---|
-| **2.8.4** | 11.12.2026 | Ansitz beginnen, Strecke, Anschuss und Auto-Standort von der Startseite ins Menü *Mehr* (*Schnell erfassen*) verlegt; laufender Ansitz mit *Beenden* auf der Startseite; Handbuch angepasst |
+| **2.9.0** | 11.12.2026 | Standbelegung: Meldungen aus WhatsApp an die App teilen, belegte Stände auf Karte und in der Standwahl, eigene Belegung und Frei-Meldung in die Gruppe; Handbuch Abschnitt 9.8 |
+| 2.8.4 | 11.12.2026 | Ansitz beginnen, Strecke, Anschuss und Auto-Standort von der Startseite ins Menü *Mehr* (*Schnell erfassen*) verlegt; laufender Ansitz mit *Beenden* auf der Startseite; Handbuch angepasst |
 | 2.8.3 | 05.12.2026 | Knöpfe der Fotoleiste auf schmalen Handys einzeilig; Handbuch beschreibt Anschussfotos, Jagderlaubnisschein und Jagdschein-Erinnerung |
 | 2.8.2 | 05.12.2026 | Jagdschein: Erinnerung monatlich ab November des Vorjahres bis zum Ablauf, mit Hinweis auf den Antrag bis Ende Januar |
 | 2.8.1 | 05.12.2026 | Nachweise: Jagderlaubnisschein neu, Schießnachweis und Waffenbesitzkarte entfernt |
